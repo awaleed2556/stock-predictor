@@ -1,0 +1,22 @@
+# Kept local, not uploaded
+data/
+docs/
+test_*.py
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bot: installed packages, its CSV output, and the browser profile (holds a psxterminal sign-in)
+bot/node_modules/
+bot/output/
+bot/browser-profile/
+
+# Editor / OS
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,15 @@
+{
+  "name": "kse100-ohlcv-bot",
+  "version": "1.0.0",
+  "description": "Visits every KSE-100 stock on psxterminal.com, grabs all loaded OHLCV candles, saves one combined CSV",
+  "main": "kse100_bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node kse100_bot.js",
+    "login": "node kse100_bot.js --login",
+    "setup": "npm install && npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
